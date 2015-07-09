@@ -45,7 +45,7 @@ Now if you want go take a look at issue 123 and you will see your pull request i
 
     ```
 git checkout gradle
-git pull upstream gradel
+git pull upstream gradle
 git push origin gradle
 ```
 
