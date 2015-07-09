@@ -6,10 +6,12 @@ Almost all software is going to have a bug of some kind. As software developers 
 ## Help Me Help You!
 
 As I mentioned above I need some help from you so I can fix the bug you found. What info could I possibly need? Here is a list of stuff that will help me:
+
 #### What version of yavijava are you using
   * If you did not obtain the jar from maven central please let me know how you built it
   * If you are using code from GitHub be sure to include the commit hash that you are on when you built the jar
-####* What version of JAVA are you using
+
+#### What version of JAVA are you using
   * Include if it is Oracle or OpenJDK
   * Are you using Groovy, or Scala or some other JVM language?
     * If  so... Include that version info as well!
