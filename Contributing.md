@@ -43,11 +43,13 @@ Now if you want go take a look at issue 123 and you will see your pull request i
 
 * Update your fork so your gradle branch is in sync with "upstream"
 
-    ```
-git checkout gradle
-git pull upstream gradle
-git push origin gradle
+```
+    git checkout gradle
+    git pull upstream gradle
+    git push origin gradle
 ```
 
-## Thanks!
+
+## Thanks! 
+
 Thank you so much for your help making yavijava a better library for our community to use. Please note if you do not follow the work flow described above and you just open a pull request we may still take your code anyway, it will just take longer. If you need help with **any** part of this process I am here to help. You can join the Gitter Chat room [here](https://gitter.im/yavijava/yavijava) and I will be happy to help you out. Responses may be slow so just hang in there.
