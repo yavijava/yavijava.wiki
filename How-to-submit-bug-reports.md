@@ -4,7 +4,8 @@ Almost all software is going to have a bug of some kind. As software developers 
 
 
 ## Help Me Help You!
-![help me help you!](https://ateachingparent.files.wordpress.com/2015/07/help-me-help-you.gif)
+![help me help you!](https://assets-global.website-files.com/583347ca8f6c7ee058111b55/58c7150725b825154a6d7268_help-me-help-you-s.gif)
+
 As I mentioned above I need some help from you so I can fix the bug you found. What info could I possibly need? Here is a list of stuff that will help me:
 
 #### What version of yavijava are you using
